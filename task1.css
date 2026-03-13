@@ -1,0 +1,79 @@
+.box{
+    height: 600px;
+    width: 300px;
+    border: 1px solid black;
+    border-radius: 10px;
+  
+
+}
+
+.main{
+    display: flex;
+    gap: 30px;
+    margin-left: 200px;
+}
+
+.top{
+    width: 40%;
+    background-color: purple;
+    border-radius: 2px;
+    margin: 10px;
+    padding: 5px;
+}
+
+img{
+    height: 300px;
+    width: 90%;
+}
+
+.mainText{
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.secondText{
+    color: gray;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-left: 10px;
+
+}
+
+
+.price{
+    font-size: 24px;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.bottomBoxMain{
+    display: flex;
+    gap: 20px;
+
+}
+.bottomBox{
+    width: 200px;
+    /* height: 70px; */
+    padding: 10px;
+    background-color: gray;
+    margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 5px;
+    font-size: 24px;
+    color: white;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.box1{
+    background-color: rgb(190, 190, 190);
+}
+
+.box2{
+    background-color: rgb(194, 133, 194);
+}
+
+

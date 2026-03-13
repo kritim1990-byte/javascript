@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Generate a random number between 1 and 10
+let gameNumber = Math.floor(Math.random() * 10) + 1;
+let userGuess;
+
+// Keep asking until the correct number is guessed
+while (true) {
+    userGuess = prompt("Guess the game number (between 1 and 10):");
+
+    if (userGuess == gameNumber) {
+        console.log("🎉 Congratulations! You guessed the correct number.");
+        break;
+    } else {
+        console.log("❌ Wrong guess. Try again!");
+    }
+}
+    </script>
+</body>
+</html>

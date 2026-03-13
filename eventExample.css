@@ -1,0 +1,24 @@
+.box{
+    height:200px;
+    width:200px;
+    border:10px solid black;
+    box-sizing: border-box;
+    padding:10px;
+    color:blue;
+    background-color: greenyellow;
+    margin: 20px;
+}
+
+#b1
+{
+     color:blue;
+}
+
+.message {
+      display: none;   /* 👈 This hides the p tag initially */
+      color: red;
+      font-size: 14px;
+    }
+
+
+

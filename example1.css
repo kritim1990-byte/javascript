@@ -1,0 +1,34 @@
+.box{
+    height:200px;
+    width:200px;
+    margin:20px;
+    box-sizing: border-box;
+    padding:10px;
+    color:blue;
+    background-color: blanchedalmond;
+    border:10px solid black;
+}
+
+#b1{
+    color:blueviolet;
+}
+
+
+.light
+{
+    background-color: white;
+    color:black;
+}
+.dark
+{
+    background-color: black;
+    color:white;
+}
+
+
+
+.message{
+    display:none;
+    color:red;
+    font-size: small;
+}

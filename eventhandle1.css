@@ -1,0 +1,25 @@
+/* #date{
+    background-color: aquamarine;
+}
+#date:hover{
+    color:blue;
+
+}
+
+#msg{
+    text-decoration:blue;
+    color:aquamarine;
+    font-size: small;
+} */
+
+div{
+    height:200px;
+    width:200px;
+    background-color: blue;
+    padding: 10px;
+    color:antiquewhite;
+    box-sizing: border-box;
+    border:1px solid black;
+    margin:15px;
+    
+}

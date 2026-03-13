@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn event propogation</title>
+</head>
+<body>
+ <p>Bubbling Phase:Event moves up through parent elements</p>
+ <P>Capturing Phase:the event travels from top to bottom</P>
+ <style>
+    .card{
+        height:200px ;
+        width:200px;
+        margin:15px;
+        padding:10px;
+        color:blueviolet;
+        background-color:aquamarine ;
+        border:10px solid blue;
+        box-sizing:border-box ;
+        align-items: center;
+        display:flex;
+        flex-direction: column;
+        justify-content:space-between ;
+    }
+    #btn{
+        padding:8px;
+        cursor:pointer;
+        
+    }
+ </style>
+ <div class="card">Product Card
+ <button id="btn">Add to cart🛒</button>
+ </div>
+<script src="Event_Propogation.js"></script>
+</body>
+</html>

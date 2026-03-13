@@ -1,0 +1,36 @@
+.container{
+    height:400px ;
+        width:400px;
+        margin:15px;
+        padding:10px;
+        color:blueviolet;
+        background-color:aquamarine ;
+        border:10px solid blue;
+        box-sizing:border-box ;
+        align-items: center;
+        display:flex;
+        flex-direction:column;
+
+}
+
+#f1{
+    color: aquamarine;
+    
+}
+#f1.addtask{
+    color: blanchedalmond;
+}
+#tasklist{
+    margin:10px;
+    font-size: small;
+    font-style: normal;
+    color:green;
+}
+
+
+.deletebtn{
+    
+    margin-left: 10px;
+    color:rgb(242, 240, 255);
+    background-color:blue;
+}
